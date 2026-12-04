@@ -114,5 +114,19 @@ const POSTS = [
 <p>Eppure, in mezzo, qualcosa c'è. Un caffè bevuto con calma. Una battuta che fa ridere. Una canzone che non sentivi da un po'.</p>
 <p>Sono cose piccole, che spesso lascio passare senza farci caso.</p>
 <p>Oggi mi va di scriverle qui. Anche un giorno qualunque può avere qualcosa da tenere.</p>`
+  },
+  {
+    id: 10,
+    date: "2026-12-04",
+    tags: ["scelte", "tempo", "crescita"],
+    title: "Non tutte le occasioni vanno colte.",
+    excerpt: "A volte le cose vanno bene non perché hai cambiato strada, ma perché hai imparato a scegliere con calma.",
+    body: `<p>Ci sono momenti in cui ti guardi intorno e inizi a chiederti se quello che hai sia ancora abbastanza. Non perché stai male, ma perché vuoi crescere. Vuoi capire se esiste qualcosa di meglio, se il tuo lavoro viene riconosciuto, se è arrivato il momento di cambiare.</p>
+<p>Negli ultimi tempi ho ascoltato, fatto domande, preso in considerazione possibilità diverse. Alcune sembravano allettanti da fuori. Poi inizi a guardarle da vicino e ti accorgi che ogni scelta ha un prezzo che non si legge in un numero.</p>
+<p>Il tempo, la libertà di organizzare una giornata, la presenza in famiglia, la serenità con cui arrivi a sera. Cose che finché le hai rischi di dare per scontate.</p>
+<p>Ho provato a gestire tutto senza fretta e senza fare il gioco delle minacce. Ho parlato con sincerità, spiegato quello che cercavo, ascoltato le risposte. E ho lasciato agli altri lo spazio per fare la loro parte, senza pretendere promesse impossibili.</p>
+<p>Alla fine qualcosa si è mosso. Non tutto è cambiato, ma una parte importante sì. E mi sono accorto che il risultato non è soltanto ciò che ho ottenuto: è anche il modo in cui ci sono arrivato. Senza bruciare rapporti, senza rincorrere una decisione, senza perdere di vista quello che per me conta.</p>
+<p>Non significa che resterò sempre dove sono. Significa che la prossima volta voglio muovermi verso qualcosa che desidero davvero, non soltanto lontano da qualcosa che mi manca.</p>
+<p>Forse è questo che voglio ricordarmi: non tutte le occasioni vanno colte. A volte basta affrontarle con lucidità perché ti aiutino a stare meglio anche dove sei. E sì, ogni tanto le cose vanno bene. Non per magia. Anche perché hai imparato a gestirle.</p>`
   }
-];
+]; 
